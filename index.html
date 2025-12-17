@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Level Up Learning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game-container">
+    <h1>🎮 Level Up Learning</h1>
+
+    <div class="stats">
+      <p>Level: <span id="level">1</span></p>
+      <p>Score: <span id="score">0</span></p>
+    </div>
+
+    <div id="question-box">
+      <p id="question">Question appears here</p>
+      <div class="options">
+        <button onclick="checkAnswer(0)">Option 1</button>
+        <button onclick="checkAnswer(1)">Option 2</button>
+        <button onclick="checkAnswer(2)">Option 3</button>
+      </div>
+    </div>
+
+    <p id="message"></p>
+
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
